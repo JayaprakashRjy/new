@@ -5,10 +5,10 @@ jobs:
   first-job:
     runs-on: ubuntu-latest
     steps:
-       - name: Pinting current working directory
-         run: echo "pwd"
-       - name: Printing todays date
-         run: echo "date"
+       - name: echo "Pinting current working directory"
+         run: pwd
+       - name: "Printing todays date"
+         run: date
 
 
 
