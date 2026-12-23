@@ -1,0 +1,14 @@
+name: first-workflow
+on:
+  workflow_dispatch:
+jobs:
+  first-job:
+    runs-on: ubuntu-latest
+    steps:
+       - name: Pinting current working directory
+         run: echo "pwd"
+       - name: Printing todays date
+         run: echo "date"
+
+
+
